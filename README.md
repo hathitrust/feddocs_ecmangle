@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> As of January 2026, the registry and supporting code for the HathiTrust federal documents repository is defunct. This code is archived and is not maintained.
+
 # Module for parsing/extracting/exploding enumeration/chronology
 Including the ECMangle module in a SourceRecord provides support for series title identification as well as enumeration/chronology parsing, expansion, and canonicalization. 
 
